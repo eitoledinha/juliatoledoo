@@ -2,31 +2,31 @@ name: Troca de Imagem Dia e Noite
 
 on:
   schedule:
-    - cron: '0 9 * * *'  # 06h00 no Brasil (UTC-3)
-    - cron: '0 21 * * *' # 18h00 no Brasil (UTC-3)
-  workflow_dispatch:      # Permite testar manualmente clicando em "Run workflow"
+    - cron: '0 9,21 * * *' # Executa às 09:00 UTC (06h BRT) e 21:00 UTC (18h BRT)
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v3
 
       - name: Verificar Horario e Trocar Imagem
         run: |
-          HORA=$(date +%H)
-          if [ $HORA -ge 09 ] && [ $HORA -lt 21 ]; then
-            # Se for dia, garante que o link aponte para githubdia.gif
+          # Pega a hora atual no fuso horario de Brasilia (UTC-3) sem zero a esquerda
+          HORA=$(TZ="America/Sao_Paulo" date +%-H)
+          
+          # Se for entre 6h e 17h, coloca a imagem do dia; senao, noite.
+          if [ "$HORA" -ge 6 ] && [ "$HORA" -lt 18 ]; then
             sed -i 's/githubnoite.gif/githubdia.gif/g' README.md
           else
-            # Se for noite, troca o link para githubnoite.gif
             sed -i 's/githubdia.gif/githubnoite.gif/g' README.md
           fi
 
       - name: Salvar Mudanca no README
         run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "action@github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
           git commit -m "Auto: Atualizando imagem de topo" || exit 0
           git push
