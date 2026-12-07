@@ -4,13 +4,16 @@
 
 # Olá! Seja bem-vindo(a).
 
-Sou estudante de Sistemas de Informação e estou em transição de carreira, compartilhando meus aprendizados e buscando minha trajetória e evolução em TI, colocando meus conhecimentos em prática e contribuindo com a empresa.
+Formada em Sistemas de Informação pelo Centro Universitário FMU. Busco aplicar a tecnologia de forma prática para otimizar processos, resolver problemas complexos e gerar valor em projetos digitais.
+Tenho perfil analítico, visão sistêmica e facilidade de adaptação. Neste repositório, compartilho meus projetos, repositórios de código e trajetória de aprendizado contínuo.
 
 ### 🎓 Conhecimentos Acadêmicos
 
 #### 🖥️ Front-end
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
 #### ⚙️ Back-end & Lógica
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -33,6 +36,8 @@ Sou estudante de Sistemas de Informação e estou em transição de carreira, co
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
